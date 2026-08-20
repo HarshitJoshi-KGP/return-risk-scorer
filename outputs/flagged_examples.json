@@ -1,0 +1,172 @@
+[
+  {
+    "order_id": "C573755",
+    "risk_score": 1.0,
+    "category": "home_goods",
+    "amount": 1.64,
+    "actually_returned": true,
+    "top_contributing_factors": [
+      {
+        "factor": "order amount",
+        "shap_contribution": 3.8815,
+        "direction": "increases risk"
+      },
+      {
+        "factor": "customer account age",
+        "shap_contribution": 0.7766,
+        "direction": "increases risk"
+      },
+      {
+        "factor": "number of past orders",
+        "shap_contribution": 0.4761,
+        "direction": "increases risk"
+      },
+      {
+        "factor": "historical return rate",
+        "shap_contribution": -0.1642,
+        "direction": "decreases risk"
+      },
+      {
+        "factor": "category = groceries",
+        "shap_contribution": -0.0622,
+        "direction": "decreases risk"
+      }
+    ]
+  },
+  {
+    "order_id": "576666",
+    "risk_score": 1.0,
+    "category": "home_goods",
+    "amount": 4.2,
+    "actually_returned": false,
+    "top_contributing_factors": [
+      {
+        "factor": "order amount",
+        "shap_contribution": 3.3636,
+        "direction": "increases risk"
+      },
+      {
+        "factor": "historical return rate",
+        "shap_contribution": 0.7716,
+        "direction": "increases risk"
+      },
+      {
+        "factor": "number of past returns",
+        "shap_contribution": 0.638,
+        "direction": "increases risk"
+      },
+      {
+        "factor": "customer account age",
+        "shap_contribution": 0.5476,
+        "direction": "increases risk"
+      },
+      {
+        "factor": "number of past orders",
+        "shap_contribution": -0.3647,
+        "direction": "decreases risk"
+      }
+    ]
+  },
+  {
+    "order_id": "C577385",
+    "risk_score": 1.0,
+    "category": "home_goods",
+    "amount": 3.3,
+    "actually_returned": true,
+    "top_contributing_factors": [
+      {
+        "factor": "order amount",
+        "shap_contribution": 3.538,
+        "direction": "increases risk"
+      },
+      {
+        "factor": "historical return rate",
+        "shap_contribution": 0.6272,
+        "direction": "increases risk"
+      },
+      {
+        "factor": "customer account age",
+        "shap_contribution": 0.4424,
+        "direction": "increases risk"
+      },
+      {
+        "factor": "number of past returns",
+        "shap_contribution": 0.2736,
+        "direction": "increases risk"
+      },
+      {
+        "factor": "hour of purchase",
+        "shap_contribution": 0.2701,
+        "direction": "increases risk"
+      }
+    ]
+  },
+  {
+    "order_id": "C575052",
+    "risk_score": 1.0,
+    "category": "apparel",
+    "amount": 1.65,
+    "actually_returned": true,
+    "top_contributing_factors": [
+      {
+        "factor": "order amount",
+        "shap_contribution": 4.2703,
+        "direction": "increases risk"
+      },
+      {
+        "factor": "historical return rate",
+        "shap_contribution": 0.436,
+        "direction": "increases risk"
+      },
+      {
+        "factor": "customer account age",
+        "shap_contribution": 0.3154,
+        "direction": "increases risk"
+      },
+      {
+        "factor": "number of past returns",
+        "shap_contribution": 0.0796,
+        "direction": "increases risk"
+      },
+      {
+        "factor": "category = groceries",
+        "shap_contribution": -0.0475,
+        "direction": "decreases risk"
+      }
+    ]
+  },
+  {
+    "order_id": "C580989",
+    "risk_score": 1.0,
+    "category": "apparel",
+    "amount": 1.65,
+    "actually_returned": true,
+    "top_contributing_factors": [
+      {
+        "factor": "order amount",
+        "shap_contribution": 3.6124,
+        "direction": "increases risk"
+      },
+      {
+        "factor": "historical return rate",
+        "shap_contribution": 0.8025,
+        "direction": "increases risk"
+      },
+      {
+        "factor": "customer account age",
+        "shap_contribution": 0.5169,
+        "direction": "increases risk"
+      },
+      {
+        "factor": "number of past returns",
+        "shap_contribution": 0.3441,
+        "direction": "increases risk"
+      },
+      {
+        "factor": "number of past orders",
+        "shap_contribution": -0.3169,
+        "direction": "decreases risk"
+      }
+    ]
+  }
+]

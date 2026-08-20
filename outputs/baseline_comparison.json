@@ -1,0 +1,21 @@
+{
+  "note": "All three models trained on the identical real-data (UCI Online Retail) temporal split used elsewhere in this project. XGBoost remains the production choice regardless of which model tops raw ROC-AUC here, because production also requires isotonic calibration (for cost-based thresholding) and stable per-order SHAP attributions (for the audit trail) -- neither of which this comparison evaluates.",
+  "best_by_roc_auc": "xgboost",
+  "models": {
+    "logistic_regression": {
+      "roc_auc": 0.9256,
+      "pr_auc": 0.7142,
+      "rationale": "Linear model; fast and fully interpretable, but can't capture the nonlinear interactions (e.g. new-customer x high-amount) the other models can."
+    },
+    "random_forest": {
+      "roc_auc": 0.9417,
+      "pr_auc": 0.7857,
+      "rationale": "Ensemble of trees; captures nonlinearity but produces noisier, less stable per-tree feature attributions than boosted trees."
+    },
+    "xgboost": {
+      "roc_auc": 0.9466,
+      "pr_auc": 0.7951,
+      "rationale": "Production choice: matches or beats the alternatives on this data, gives stable SHAP attributions, and handles the mixed numeric/categorical feature set natively."
+    }
+  }
+}

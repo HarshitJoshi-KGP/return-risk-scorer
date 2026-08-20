@@ -1,0 +1,37 @@
+{
+  "n_train": 14914,
+  "n_calib": 2633,
+  "n_test": 4387,
+  "train_date_range": [
+    "2010-12-01 08:26:00",
+    "2011-09-21 08:55:00"
+  ],
+  "test_date_range": [
+    "2011-10-26 12:22:00",
+    "2011-12-09 12:50:00"
+  ],
+  "train_return_rate": 0.17285771758079657,
+  "test_return_rate": 0.1397310234784591,
+  "feature_columns": [
+    "amount",
+    "discount_pct",
+    "customer_tenure_days",
+    "is_new_customer",
+    "prior_orders",
+    "prior_returns",
+    "prior_return_rate",
+    "device_ip_reuse",
+    "address_mismatch",
+    "hour_of_day",
+    "is_late_night",
+    "category__apparel",
+    "category__beauty",
+    "category__books",
+    "category__electronics",
+    "category__footwear",
+    "category__groceries",
+    "category__home_goods",
+    "payment_method__card"
+  ],
+  "model_version": "return-risk-scorer-v1"
+}

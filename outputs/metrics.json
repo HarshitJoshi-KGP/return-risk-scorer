@@ -1,0 +1,71 @@
+{
+  "roc_auc": 0.9426,
+  "average_precision": 0.7642,
+  "chosen_threshold": 0.27,
+  "threshold_selected_on": "calibration slice (data/calib_scored.csv), not test",
+  "precision_at_threshold": 0.6944,
+  "recall_at_threshold": 0.8157,
+  "f1_at_threshold": 0.7502,
+  "brier_score": 0.0527,
+  "confusion_matrix": {
+    "tn": 3554,
+    "fp": 220,
+    "fn": 113,
+    "tp": 500
+  },
+  "estimated_cost_at_chosen_threshold_inr": 11769.08,
+  "estimated_cost_flag_none_inr": 14020.5,
+  "estimated_cost_flag_all_inr": 212329.46,
+  "cost_savings_vs_flag_none_pct": 16.06,
+  "fp_cost_rate_assumption": 0.15,
+  "fn_cost_rate_assumption": 0.35,
+  "calibration_bins": [
+    {
+      "predicted_mean": 0.031,
+      "observed_rate": 0.016,
+      "n": 3307
+    },
+    {
+      "predicted_mean": 0.138,
+      "observed_rate": 0.1,
+      "n": 201
+    },
+    {
+      "predicted_mean": 0.257,
+      "observed_rate": 0.261,
+      "n": 161
+    },
+    {
+      "predicted_mean": 0.309,
+      "observed_rate": 0.311,
+      "n": 61
+    },
+    {
+      "predicted_mean": 0.463,
+      "observed_rate": 0.368,
+      "n": 19
+    },
+    {
+      "predicted_mean": 0.581,
+      "observed_rate": 0.586,
+      "n": 263
+    },
+    {
+      "predicted_mean": 0.721,
+      "observed_rate": 0.719,
+      "n": 32
+    },
+    {
+      "predicted_mean": 0.822,
+      "observed_rate": 0.836,
+      "n": 232
+    },
+    {
+      "predicted_mean": 0.942,
+      "observed_rate": 0.91,
+      "n": 111
+    }
+  ],
+  "n_test_orders": 4387,
+  "n_calib_orders": 2633
+}
