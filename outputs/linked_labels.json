@@ -1,0 +1,19 @@
+{
+  "original_label": {
+    "returned_rows_that_are_cancellation_invoices_pct": 100.0,
+    "model_roc_auc": 0.9426,
+    "amount_alone_roc_auc": 0.9285231397792574
+  },
+  "linked_label": {
+    "n_train": 11053,
+    "n_test": 3136,
+    "test_return_rate": 0.1441326530612245,
+    "roc_auc": 0.6953055965867876,
+    "roc_auc_95ci": [
+      0.6679570825589157,
+      0.7233226199324213
+    ],
+    "pr_auc": 0.2992668478732304,
+    "amount_alone_roc_auc": 0.6421142826055419
+  }
+}
