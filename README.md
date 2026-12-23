@@ -1,5 +1,7 @@
 # Return-Risk Scorer
 
+[![Live demo](https://img.shields.io/badge/demo-Streamlit-ff4b4b.svg)](https://fhfuukgtvzdacfeexw2s46.streamlit.app/)
+
 Scores an order's return risk and turns the score into a decision: approve, flag, or send to a person.
 Built on real transactions from the
 [UCI Online Retail dataset](https://archive.ics.uci.edu/dataset/352/online+retail). Shortlisted in the
